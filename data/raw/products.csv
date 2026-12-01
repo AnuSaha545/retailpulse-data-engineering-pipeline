@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_cost
+P001,Product 1,Grocery,421.3
+P002,Product 2,Electronics,1335.02
+P003,Product 3,Home,875.98
+P004,Product 4,Grocery,1734.48
+P005,Product 5,Electronics,1363.06
+P006,Product 6,Electronics,168.19
+P007,Product 7,Home,1611.16
+P008,Product 8, ,534.88
+P009,Product 9,Clothing,1095.76
+P010,Product 10,Clothing,872.67
+P011,Product 11,Home,952.12
+P012,Product 12,Electronics,914.1
+P013,Product 13,Books,240.92
+P014,Product 14,Books,1680.25
+P015,Product 15,Electronics,1856.42
+P016,Product 16,Clothing,374.31
+P017,Product 17,Grocery,988.65
+P018,Product 18,Grocery,1809.76
+P019,Product 19,Clothing,789.0
+P020,Product 20,Grocery,567.15
+P021,Product 21,Grocery,606.24
+P022,Product 22,Books,1340.65
+P023,Product 23,Grocery,351.85
+P024,Product 24,Home,474.52
+P025,Product 25,Electronics,1179.4
+P026,Product 26,Books,168.87
+P027,Product 27,Home,161.47
+P028,Product 28,Books,979.74
+P029,Product 29,Books,356.99
+P030,Product 30,Books,206.22
